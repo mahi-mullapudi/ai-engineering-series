@@ -1,10 +1,13 @@
-# PyTorch for the two Book 1 chapters that need it (ch05 and ch12). NumPy is not
-# imported by either, but PyTorch warns on startup when it is missing.
+# PyTorch for the two Book 1 chapters that train a model (5 and 12). NumPy is
+# not imported by either, but PyTorch warns on startup when it is missing.
 #
 #   pip install -r requirements/core.txt -r requirements/torch.txt
 #
-# On Linux without a GPU, the CPU build of PyTorch is a much smaller download:
+# It is not in core.txt so that a reader working through Book 3 never downloads
+# it. On Linux the default wheel is the CUDA build, about 3 GB with its
+# libraries. The CPU build is about 220 MB and is all these chapters need, so
+# install it first:
+#
 #   pip install torch --index-url https://download.pytorch.org/whl/cpu
-
 torch>=2.5,<3
 numpy>=2.0,<3

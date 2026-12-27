@@ -44,9 +44,9 @@ conventions behind the manifests and tests are in
 
 ## Editions
 
-A printed book cannot change, so each edition gets a git tag once it is on sale.
-`b1-e1` is the first edition of Book 1. Check it out to get exactly the code the
-pages describe:
+A printed book cannot change, so each edition gets a git tag before it goes on
+sale. `b1-e1` is the first edition of Book 1, due in January 2027. Check it out
+to get exactly the code the pages describe:
 
 ```bash
 git checkout b1-e1
@@ -62,5 +62,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Licence
 
 The code is [MIT licensed](LICENSE). The exercise statements and written
-answers are copyright Mahi Mullapudi. The books themselves are not in this
+answers are copyright Mahidhar Mullapudi. The books themselves are not in this
 repository.
