@@ -1,0 +1,49 @@
+{
+  "$schema": "../../manifest.schema.json",
+  "book": "b1-foundations",
+  "chapter": "ch02",
+  "id": "b1-ch02",
+  "title": "The Math You Actually Need",
+  "requires": {
+    "python": ["core"],
+    "node": ">=22",
+    "dotnet": ">=10"
+  },
+  "network": false,
+  "gpu": false,
+  "examples": [
+    {
+      "id": "numeric-stability",
+      "title": "Stable softmax, cross-entropy, and shape-checking matmul",
+      "parity": "exact",
+      "languages": {
+        "python": {
+          "entry": "python/numeric_stability.py",
+          "test": "python/test_numeric_stability.py"
+        },
+        "typescript": {
+          "entry": "typescript/numeric-stability.ts",
+          "test": "typescript/numeric-stability.test.ts"
+        },
+        "csharp": {
+          "entry": "csharp/NumericStability.cs",
+          "test": "csharp/NumericStability.cs"
+        }
+      }
+    }
+  ],
+  "exercises": [
+    { "n": 1, "kind": "recall", "solution": "solutions/README.md#exercise-1" },
+    { "n": 2, "kind": "recall", "solution": "solutions/README.md#exercise-2" },
+    { "n": 3, "kind": "recall", "solution": "solutions/README.md#exercise-3" },
+    { "n": 4, "kind": "apply", "solution": "solutions/README.md#exercise-4" },
+    { "n": 5, "kind": "apply", "solution": "solutions/README.md#exercise-5" },
+    { "n": 6, "kind": "apply", "solution": "solutions/README.md#exercise-6" },
+    { "n": 7, "kind": "apply", "solution": "solutions/README.md#exercise-7" },
+    { "n": 8, "kind": "apply", "solution": "solutions/README.md#exercise-8" },
+    { "n": 9, "kind": "extend", "solution": "solutions/README.md#exercise-9" },
+    { "n": 10, "kind": "extend", "solution": "solutions/README.md#exercise-10" },
+    { "n": 11, "kind": "extend", "solution": "solutions/README.md#exercise-11" },
+    { "n": 12, "kind": "open", "solution": "solutions/README.md#exercise-12" }
+  ]
+}

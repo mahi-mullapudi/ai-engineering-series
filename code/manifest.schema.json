@@ -1,0 +1,115 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Chapter example manifest",
+  "description": "Every chapter directory under code/ carries one of these. It is the single contract that the test runner, the environment check, the snippet generator and CI all read. Nothing discovers files by globbing, because a glob cannot tell a source file whose test was accidentally deleted from one that never had one.",
+  "type": "object",
+  "required": ["book", "chapter", "id", "title", "examples"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "book": {
+      "type": "string",
+      "pattern": "^b[1-5]-[a-z-]+$",
+      "description": "Directory name, e.g. b3-agents."
+    },
+    "chapter": { "type": "string", "pattern": "^ch[0-9]{2}$" },
+    "id": {
+      "type": "string",
+      "pattern": "^b[1-5]-ch[0-9]{2}$",
+      "description": "Stable public identifier. Snippet names derive from it, so treat it as a published API: printed books point at it and cannot be edited."
+    },
+    "title": { "type": "string" },
+    "requires": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "What a reader needs before this chapter will run. check-env.py reads this, scoped to the language they actually chose.",
+      "properties": {
+        "python": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Requirement group names, resolved against code/requirements/<name>.txt."
+        },
+        "node": { "type": "string" },
+        "dotnet": { "type": "string" }
+      }
+    },
+    "network": {
+      "type": "boolean",
+      "default": false,
+      "description": "True if the example calls a paid or remote API. Those are excluded from the default test run, which stays free and offline."
+    },
+    "gpu": { "type": "boolean", "default": false },
+    "examples": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "languages"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Unique within the chapter. Combined with the chapter id it forms the snippet name, e.g. py-b3-ch01-minimal-agent."
+          },
+          "title": { "type": "string" },
+          "parity": {
+            "type": "string",
+            "enum": ["exact", "structured", "tolerant", "none"],
+            "default": "exact",
+            "description": "How strictly the language ports must agree. 'exact' compares stdout byte for byte after whitespace normalisation and suits deterministic examples. 'structured' compares parsed output and suits anything with timings or floats. 'none' is for examples that are genuinely language-specific, and needs a reason in the chapter README."
+          },
+          "languages": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": false,
+            "properties": {
+              "python": { "$ref": "#/definitions/port" },
+              "typescript": { "$ref": "#/definitions/port" },
+              "csharp": { "$ref": "#/definitions/port" }
+            }
+          }
+        }
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "description": "One entry per exercise printed in the chapter. The count is checked against the chapter source, so prose cannot promise a solution that does not exist.",
+      "items": {
+        "type": "object",
+        "required": ["n", "kind", "solution"],
+        "additionalProperties": false,
+        "properties": {
+          "n": { "type": "integer", "minimum": 1 },
+          "kind": { "type": "string", "enum": ["recall", "apply", "extend", "open"] },
+          "solution": {
+            "type": "string",
+            "description": "Path, relative to the chapter directory, to the answer note, rubric or reference implementation. Checked for existence."
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "port": {
+      "type": "object",
+      "required": ["entry"],
+      "additionalProperties": false,
+      "properties": {
+        "entry": {
+          "type": "string",
+          "description": "The runnable file. Running it with no arguments prints the demo."
+        },
+        "test": {
+          "type": "string",
+          "description": "The test file. Omit only when the entry has no behaviour to assert; the runner reports untested examples."
+        },
+        "snippet": {
+          "type": "boolean",
+          "default": true,
+          "description": "Whether to generate Quarto partials from this file. Set false for solution files, which are never printed."
+        }
+      }
+    }
+  }
+}

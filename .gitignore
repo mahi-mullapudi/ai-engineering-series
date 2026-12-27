@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+bin/
+obj/
+node_modules/
+# CI writes one to pin the .NET SDK.
+code/global.json

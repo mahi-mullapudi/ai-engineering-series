@@ -1,0 +1,22 @@
+# Everything the test suite needs, and nothing else.
+#
+# Chapter 1 of Book 3 needs no third-party package at all. This file exists so
+# that a reader who wants to run the tests can, without installing Torch.
+#
+#   pip install -r requirements/core.txt
+#
+# Upper bounds are deliberate. A book is read for years, and `>=` selects an API
+# that did not exist when the examples were tested.
+#
+# A floor can also be a security floor. Where one is, the advisory is named, so
+# that a later reader does not lower it back to where the examples were first
+# written and reintroduce the bug.
+
+# 9.0.3 fixes CVE-2025-71176: on UNIX, pytest through 9.0.2 reuses a predictable
+# /tmp/pytest-of-{user} directory, which a local user can pre-create.
+pytest>=9.0.3,<10
+
+# Nothing here is async yet, but this is what a reader gets when they add a test
+# that is. Below 1.3 the plugin caps pytest at <9 and silently holds the line
+# above back with it.
+pytest-asyncio>=1.3,<2

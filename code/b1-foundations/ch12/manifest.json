@@ -1,0 +1,49 @@
+{
+  "$schema": "../../manifest.schema.json",
+  "book": "b1-foundations",
+  "chapter": "ch12",
+  "id": "b1-ch12",
+  "title": "Capstone: Build TinyGPT",
+  "requires": {
+    "python": ["core", "torch"]
+  },
+  "network": false,
+  "gpu": false,
+  "examples": [
+    {
+      "id": "tinygpt",
+      "title": "TinyGPT: minimal decoder-only transformer",
+      "parity": "none",
+      "languages": {
+        "python": {
+          "entry": "python/tinygpt.py",
+          "test": "python/test_tinygpt.py"
+        }
+      }
+    },
+    {
+      "id": "sample-stages",
+      "title": "Samples printed in Chapters 10 and 12",
+      "parity": "none",
+      "languages": {
+        "python": {
+          "entry": "python/sample_stages.py",
+          "test": "python/test_sample_stages.py"
+        }
+      }
+    }
+  ],
+  "exercises": [
+    { "n": 1, "kind": "recall", "solution": "solutions/README.md#exercise-1" },
+    { "n": 2, "kind": "recall", "solution": "solutions/README.md#exercise-2" },
+    { "n": 3, "kind": "recall", "solution": "solutions/README.md#exercise-3" },
+    { "n": 4, "kind": "apply", "solution": "solutions/README.md#exercise-4" },
+    { "n": 5, "kind": "apply", "solution": "solutions/README.md#exercise-5" },
+    { "n": 6, "kind": "apply", "solution": "solutions/README.md#exercise-6" },
+    { "n": 7, "kind": "extend", "solution": "solutions/README.md#exercise-7" },
+    { "n": 8, "kind": "extend", "solution": "solutions/README.md#exercise-8" },
+    { "n": 9, "kind": "extend", "solution": "solutions/README.md#exercise-9" },
+    { "n": 10, "kind": "extend", "solution": "solutions/README.md#exercise-10" },
+    { "n": 11, "kind": "open", "solution": "solutions/README.md#exercise-11" }
+  ]
+}

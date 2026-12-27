@@ -1,0 +1,48 @@
+{
+  "$schema": "../../manifest.schema.json",
+  "book": "b1-foundations",
+  "chapter": "ch06",
+  "id": "b1-ch06",
+  "title": "Representing Language",
+  "requires": {
+    "python": ["core"],
+    "node": ">=22",
+    "dotnet": ">=9"
+  },
+  "network": false,
+  "gpu": false,
+  "examples": [
+    {
+      "id": "bpe",
+      "title": "Dependency-free BPE trainer and encoder",
+      "parity": "exact",
+      "languages": {
+        "python": {
+          "entry": "python/bpe.py",
+          "test": "python/test_bpe.py"
+        },
+        "typescript": {
+          "entry": "typescript/bpe.ts",
+          "test": "typescript/bpe.test.ts"
+        },
+        "csharp": {
+          "entry": "csharp/Bpe.cs",
+          "test": "csharp/Bpe.cs"
+        }
+      }
+    }
+  ],
+  "exercises": [
+    { "n": 1, "kind": "recall", "solution": "solutions/README.md#exercise-1" },
+    { "n": 2, "kind": "recall", "solution": "solutions/README.md#exercise-2" },
+    { "n": 3, "kind": "recall", "solution": "solutions/README.md#exercise-3" },
+    { "n": 4, "kind": "apply", "solution": "solutions/README.md#exercise-4" },
+    { "n": 5, "kind": "apply", "solution": "solutions/README.md#exercise-5" },
+    { "n": 6, "kind": "apply", "solution": "solutions/README.md#exercise-6" },
+    { "n": 7, "kind": "apply", "solution": "solutions/README.md#exercise-7" },
+    { "n": 8, "kind": "extend", "solution": "solutions/README.md#exercise-8" },
+    { "n": 9, "kind": "extend", "solution": "solutions/README.md#exercise-9" },
+    { "n": 10, "kind": "extend", "solution": "solutions/README.md#exercise-10" },
+    { "n": 11, "kind": "open", "solution": "solutions/README.md#exercise-11" }
+  ]
+}

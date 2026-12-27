@@ -1,0 +1,49 @@
+{
+  "$schema": "../../manifest.schema.json",
+  "book": "b1-foundations",
+  "chapter": "ch01",
+  "id": "b1-ch01",
+  "title": "Why Language Models Work",
+  "requires": {
+    "python": ["core"],
+    "node": ">=22",
+    "dotnet": ">=10"
+  },
+  "network": false,
+  "gpu": false,
+  "examples": [
+    {
+      "id": "ngram-model",
+      "title": "Character-level bigram and trigram language model",
+      "parity": "exact",
+      "languages": {
+        "python": {
+          "entry": "python/ngram_model.py",
+          "test": "python/test_ngram_model.py"
+        },
+        "typescript": {
+          "entry": "typescript/ngram-model.ts",
+          "test": "typescript/ngram-model.test.ts"
+        },
+        "csharp": {
+          "entry": "csharp/NgramModel.cs",
+          "test": "csharp/NgramModel.cs"
+        }
+      }
+    }
+  ],
+  "exercises": [
+    { "n": 1, "kind": "recall", "solution": "solutions/README.md#exercise-1" },
+    { "n": 2, "kind": "recall", "solution": "solutions/README.md#exercise-2" },
+    { "n": 3, "kind": "recall", "solution": "solutions/README.md#exercise-3" },
+    { "n": 4, "kind": "apply", "solution": "solutions/README.md#exercise-4" },
+    { "n": 5, "kind": "apply", "solution": "solutions/README.md#exercise-5" },
+    { "n": 6, "kind": "apply", "solution": "solutions/README.md#exercise-6" },
+    { "n": 7, "kind": "apply", "solution": "solutions/README.md#exercise-7" },
+    { "n": 8, "kind": "extend", "solution": "solutions/README.md#exercise-8" },
+    { "n": 9, "kind": "extend", "solution": "solutions/README.md#exercise-9" },
+    { "n": 10, "kind": "extend", "solution": "solutions/README.md#exercise-10" },
+    { "n": 11, "kind": "open", "solution": "solutions/README.md#exercise-11" },
+    { "n": 12, "kind": "open", "solution": "solutions/README.md#exercise-12" }
+  ]
+}

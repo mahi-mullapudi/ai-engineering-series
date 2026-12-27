@@ -1,0 +1,25 @@
+{
+  "$comment": "A printed book is immutable and a git branch is not. This file is the join between them: every book prints its edition and the code release it was tested against, and a reader can check out that tag and get exactly what the pages describe. Paths, example ids and region names are a published API from the moment an edition ships.",
+  "series": "The AI Engineering Series",
+  "edition": "1",
+  "status": "draft",
+  "released": null,
+  "books": [
+    { "id": "b1", "dir": "b1-foundations", "title": "Foundations", "edition": "1", "status": "draft" },
+    { "id": "b2", "dir": "b2-applications", "title": "Applications", "edition": "1", "status": "draft" },
+    { "id": "b3", "dir": "b3-agents", "title": "Agents", "edition": "1", "status": "draft" },
+    { "id": "b4", "dir": "b4-post-training", "title": "Post-Training", "edition": "1", "status": "draft" },
+    { "id": "b5", "dir": "b5-production", "title": "Production", "edition": "1", "status": "draft" }
+  ],
+  "tested_against": {
+    "python": "3.12",
+    "node": "24.15",
+    "dotnet": "10.0"
+  },
+  "policy": {
+    "tags": "Each book is tagged independently as <book>-e<edition>, e.g. b3-e1. A tag is never moved.",
+    "support": "The current edition and the one before it receive fixes. Older editions keep their tag and stop receiving them.",
+    "breaking": "Renaming a directory, an example id or a region name breaks a printed reference. After an edition ships, those change only in the next edition.",
+    "links": "Books print the repository URL and chapter paths, never a branch URL, because a URL containing a branch name is a promise about a moving target."
+  }
+}

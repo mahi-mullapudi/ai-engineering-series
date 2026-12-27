@@ -1,0 +1,69 @@
+name: Code bug
+description: An example does not run, or runs and gives the wrong answer.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you file: run `python check-env.py`. Most reports turn out to be
+        a runtime version, and it will tell you in about two seconds.
+
+        Questions about how something works belong in Discussions. Mistakes in
+        the printed text belong in an Erratum.
+
+  - type: input
+    id: chapter
+    attributes:
+      label: Which example
+      description: The chapter id and the example, from the chapter's manifest.json.
+      placeholder: b1-ch01 / ngram-model
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [Python, TypeScript, C#, all three]
+    validations:
+      required: true
+
+  - type: textarea
+    id: command
+    attributes:
+      label: What you ran
+      description: The exact command, from the directory you ran it in.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened
+      description: >
+        Paste the output. If it is long, the last thirty lines are usually
+        enough. If the code ran but gave a wrong answer, say what the right
+        answer would have been.
+    validations:
+      required: true
+
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: Paste the whole output of `python check-env.py`.
+      render: shell
+    validations:
+      required: true
+
+  - type: input
+    id: release
+    attributes:
+      label: Code release
+      description: >
+        The tag or commit you have checked out (`git describe --tags --always`).
+        If you downloaded a ZIP, the edition from EDITION.json.
+      placeholder: b1-e1
+    validations:
+      required: true

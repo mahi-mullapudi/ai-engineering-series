@@ -1,0 +1,48 @@
+{
+  "$schema": "../../manifest.schema.json",
+  "book": "b1-foundations",
+  "chapter": "ch10",
+  "id": "b1-ch10",
+  "title": "Generating Text",
+  "requires": {
+    "python": ["core"],
+    "node": ">=22",
+    "dotnet": ">=10"
+  },
+  "network": false,
+  "gpu": false,
+  "examples": [
+    {
+      "id": "sampling",
+      "title": "Sampling strategies with deterministic PRNG",
+      "parity": "exact",
+      "languages": {
+        "python": {
+          "entry": "python/sampling.py",
+          "test": "python/test_sampling.py"
+        },
+        "typescript": {
+          "entry": "typescript/sampling.ts",
+          "test": "typescript/sampling.test.ts"
+        },
+        "csharp": {
+          "entry": "csharp/Sampling.cs",
+          "test": "csharp/Sampling.cs"
+        }
+      }
+    }
+  ],
+  "exercises": [
+    { "n": 1, "kind": "recall", "solution": "solutions/README.md#exercise-1" },
+    { "n": 2, "kind": "recall", "solution": "solutions/README.md#exercise-2" },
+    { "n": 3, "kind": "apply", "solution": "solutions/README.md#exercise-3" },
+    { "n": 4, "kind": "apply", "solution": "solutions/README.md#exercise-4" },
+    { "n": 5, "kind": "apply", "solution": "solutions/README.md#exercise-5" },
+    { "n": 6, "kind": "extend", "solution": "solutions/README.md#exercise-6" },
+    { "n": 7, "kind": "extend", "solution": "solutions/README.md#exercise-7" },
+    { "n": 8, "kind": "extend", "solution": "solutions/README.md#exercise-8" },
+    { "n": 9, "kind": "open", "solution": "solutions/README.md#exercise-9" },
+    { "n": 10, "kind": "open", "solution": "solutions/README.md#exercise-10" },
+    { "n": 11, "kind": "open", "solution": "solutions/README.md#exercise-11" }
+  ]
+}

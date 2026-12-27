@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question about the book or the code
+    url: https://github.com/mahi-mullapudi/ai-engineering-series/discussions
+    about: >
+      "How does X work?", "why did you choose Y?", "how would I apply this to
+      my system?" — these get better answers in Discussions, where other
+      readers can find them. Issues are for things that are broken.
+  - name: Security problem
+    url: https://github.com/mahi-mullapudi/ai-engineering-series/security/advisories/new
+    about: >
+      Report privately. The examples are teaching code and are not hardened,
+      but if something here would mislead a reader into an insecure production
+      system, that is worth fixing quietly first.

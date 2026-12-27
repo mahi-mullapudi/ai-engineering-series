@@ -1,0 +1,48 @@
+{
+  "$schema": "../../manifest.schema.json",
+  "book": "b1-foundations",
+  "chapter": "ch07",
+  "id": "b1-ch07",
+  "title": "Attention",
+  "requires": {
+    "python": ["core"],
+    "node": ">=22",
+    "dotnet": ">=10"
+  },
+  "network": false,
+  "gpu": false,
+  "examples": [
+    {
+      "id": "attention",
+      "title": "Scaled dot-product attention with causal masking and multi-head",
+      "parity": "exact",
+      "languages": {
+        "python": {
+          "entry": "python/attention.py",
+          "test": "python/test_attention.py"
+        },
+        "typescript": {
+          "entry": "typescript/attention.ts",
+          "test": "typescript/attention.test.ts"
+        },
+        "csharp": {
+          "entry": "csharp/Attention.cs",
+          "test": "csharp/Attention.cs"
+        }
+      }
+    }
+  ],
+  "exercises": [
+    { "n": 1, "kind": "recall", "solution": "solutions/README.md#exercise-1" },
+    { "n": 2, "kind": "recall", "solution": "solutions/README.md#exercise-2" },
+    { "n": 3, "kind": "recall", "solution": "solutions/README.md#exercise-3" },
+    { "n": 4, "kind": "apply", "solution": "solutions/README.md#exercise-4" },
+    { "n": 5, "kind": "apply", "solution": "solutions/README.md#exercise-5" },
+    { "n": 6, "kind": "apply", "solution": "solutions/README.md#exercise-6" },
+    { "n": 7, "kind": "apply", "solution": "solutions/README.md#exercise-7" },
+    { "n": 8, "kind": "extend", "solution": "solutions/README.md#exercise-8" },
+    { "n": 9, "kind": "extend", "solution": "solutions/README.md#exercise-9" },
+    { "n": 10, "kind": "extend", "solution": "solutions/README.md#exercise-10" },
+    { "n": 11, "kind": "open", "solution": "solutions/README.md#exercise-11" }
+  ]
+}

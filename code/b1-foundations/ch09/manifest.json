@@ -1,0 +1,47 @@
+{
+  "$schema": "../../manifest.schema.json",
+  "book": "b1-foundations",
+  "chapter": "ch09",
+  "id": "b1-ch09",
+  "title": "Training a Language Model",
+  "requires": {
+    "python": ["core"],
+    "node": ">=22",
+    "dotnet": ">=10"
+  },
+  "network": false,
+  "gpu": false,
+  "examples": [
+    {
+      "id": "perplexity",
+      "title": "Cross-entropy, perplexity, bits-per-byte, and scaling laws",
+      "parity": "exact",
+      "languages": {
+        "python": {
+          "entry": "python/perplexity.py",
+          "test": "python/test_perplexity.py"
+        },
+        "typescript": {
+          "entry": "typescript/perplexity.ts",
+          "test": "typescript/perplexity.test.ts"
+        },
+        "csharp": {
+          "entry": "csharp/Perplexity.cs",
+          "test": "csharp/Perplexity.cs"
+        }
+      }
+    }
+  ],
+  "exercises": [
+    { "n": 1, "kind": "recall", "solution": "solutions/README.md#exercise-1" },
+    { "n": 2, "kind": "recall", "solution": "solutions/README.md#exercise-2" },
+    { "n": 3, "kind": "apply", "solution": "solutions/README.md#exercise-3" },
+    { "n": 4, "kind": "apply", "solution": "solutions/README.md#exercise-4" },
+    { "n": 5, "kind": "apply", "solution": "solutions/README.md#exercise-5" },
+    { "n": 6, "kind": "apply", "solution": "solutions/README.md#exercise-6" },
+    { "n": 7, "kind": "extend", "solution": "solutions/README.md#exercise-7" },
+    { "n": 8, "kind": "extend", "solution": "solutions/README.md#exercise-8" },
+    { "n": 9, "kind": "extend", "solution": "solutions/README.md#exercise-9" },
+    { "n": 10, "kind": "open", "solution": "solutions/README.md#exercise-10" }
+  ]
+}

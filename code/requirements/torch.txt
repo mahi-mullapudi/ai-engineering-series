@@ -1,0 +1,10 @@
+# PyTorch for the two Book 1 chapters that need it (ch05 and ch12). NumPy is not
+# imported by either, but PyTorch warns on startup when it is missing.
+#
+#   pip install -r requirements/core.txt -r requirements/torch.txt
+#
+# On Linux without a GPU, the CPU build of PyTorch is a much smaller download:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.5,<3
+numpy>=2.0,<3

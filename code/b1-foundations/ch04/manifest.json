@@ -1,0 +1,49 @@
+{
+  "$schema": "../../manifest.schema.json",
+  "book": "b1-foundations",
+  "chapter": "ch04",
+  "id": "b1-ch04",
+  "title": "Training That Converges",
+  "requires": {
+    "python": ["core"],
+    "node": ">=22",
+    "dotnet": ">=10"
+  },
+  "network": false,
+  "gpu": false,
+  "examples": [
+    {
+      "id": "optimizers",
+      "title": "SGD, momentum, Adam, and AdamW on a shared objective",
+      "parity": "exact",
+      "languages": {
+        "python": {
+          "entry": "python/optimizers.py",
+          "test": "python/test_optimizers.py"
+        },
+        "typescript": {
+          "entry": "typescript/optimizers.ts",
+          "test": "typescript/optimizers.test.ts"
+        },
+        "csharp": {
+          "entry": "csharp/Optimizers.cs",
+          "test": "csharp/Optimizers.cs"
+        }
+      }
+    }
+  ],
+  "exercises": [
+    { "n": 1, "kind": "recall", "solution": "solutions/README.md#exercise-1" },
+    { "n": 2, "kind": "recall", "solution": "solutions/README.md#exercise-2" },
+    { "n": 3, "kind": "apply", "solution": "solutions/README.md#exercise-3" },
+    { "n": 4, "kind": "apply", "solution": "solutions/README.md#exercise-4" },
+    { "n": 5, "kind": "apply", "solution": "solutions/README.md#exercise-5" },
+    { "n": 6, "kind": "extend", "solution": "solutions/README.md#exercise-6" },
+    { "n": 7, "kind": "extend", "solution": "solutions/README.md#exercise-7" },
+    { "n": 8, "kind": "extend", "solution": "solutions/README.md#exercise-8" },
+    { "n": 9, "kind": "open", "solution": "solutions/README.md#exercise-9" },
+    { "n": 10, "kind": "open", "solution": "solutions/README.md#exercise-10" },
+    { "n": 11, "kind": "open", "solution": "solutions/README.md#exercise-11" },
+    { "n": 12, "kind": "open", "solution": "solutions/README.md#exercise-12" }
+  ]
+}

@@ -1,0 +1,71 @@
+name: Erratum
+description: A mistake in the printed book — text, figure, table or listing.
+labels: ["erratum"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Errata are collected, published on the errata page, and
+        corrected in the next printing. The edition and the page number are the
+        two fields that make that possible, so please do not skip them.
+
+  - type: dropdown
+    id: book
+    attributes:
+      label: Book
+      options:
+        - "1 — Foundations"
+        - "2 — Applications"
+        - "3 — Agents"
+        - "4 — Post-Training"
+        - "5 — Production"
+    validations:
+      required: true
+
+  - type: input
+    id: edition
+    attributes:
+      label: Edition and printing
+      description: On the copyright page, a few pages into the front matter.
+      placeholder: First edition, second printing
+    validations:
+      required: true
+
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      description: >
+        Page numbers differ between print and EPUB, and an EPUB reflows, so a
+        section heading is more use than a page number there.
+      options: [Print, PDF, EPUB, Kindle]
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Where
+      description: Chapter and page for print or PDF. Chapter and section heading for EPUB or Kindle.
+      placeholder: Chapter 1, page 14, second paragraph
+    validations:
+      required: true
+
+  - type: textarea
+    id: says
+    attributes:
+      label: What it says
+      description: Quote the sentence, caption or line as printed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: should
+    attributes:
+      label: What it should say
+      description: >
+        If you are sure, give the correction. If you are not sure but something
+        is wrong, say what confused you — that is still worth reporting, and
+        often points at a bigger problem than a typo.
+    validations:
+      required: true
